@@ -1,0 +1,11 @@
+name: "base"
+channels:
+ - conda-forge
+dependencies:
+  - pip
+  - python==3.10.11
+  - pip:
+    - pybamm==25.8.0
+    - pandas
+    - matplotlib
+prefix: "/opt/conda"
