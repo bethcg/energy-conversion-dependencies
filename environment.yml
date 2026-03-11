@@ -1,6 +1,7 @@
 name: "base"
 channels:
  - conda-forge
+ - nodefaults
 dependencies:
   - pip
   - python==3.10.11
